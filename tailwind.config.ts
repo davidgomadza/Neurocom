@@ -65,6 +65,13 @@ export default {
           border: 'hsl(var(--sidebar-border))',
           ring: 'hsl(var(--sidebar-ring))',
         },
+        // Custom colors from proposal
+        glass: 'var(--glass)',
+        danger: 'var(--danger)',
+        warning: 'var(--warning)',
+        success: 'var(--success)',
+        neural: 'var(--neural)',
+        webrtc: 'var(--webrtc)',
       },
       borderRadius: {
         lg: 'var(--radius)',
